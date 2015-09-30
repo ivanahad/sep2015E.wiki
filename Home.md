@@ -4,7 +4,7 @@ Welcome to the documentation for the software developed by group E for the LINGI
 
 ## Quickstart
 
-For developers and admins : [[Admin]]
+For developers and admins : [[Admins]]
 
 For users : [[Users]]
 
