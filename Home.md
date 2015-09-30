@@ -8,6 +8,10 @@ For developers and admins : [[Admins]]
 
 For users : [[Users]]
 
+## Website navigation
+
+**TODO**
+
 ## Data management
 
 [[What kind of data are collected ?|Data Collection]]
