@@ -6,4 +6,4 @@ In the same way and for the same purposes, data of court owners who have made th
 
 ***
 
-Please note that all informations collected are kept on the same server as the website itself, and that this software will not share it with any other third party except for the organization. Only the admin using this software can decide to share those informations with third parties.
+Please note that all informations collected are kept on the same server as the website itself, and that this software will not share it with any other third party except for the organization. Only the administrator using this software can decide to share those informations with third parties.
