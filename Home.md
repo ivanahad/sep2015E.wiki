@@ -10,6 +10,6 @@ For users : [[Users]]
 
 ## Data management
 
-[[What kind of data are collected ?]]
+[[What kind of data are collected ?|Data Collection]]
 
-[[Database structure explanation.]]
+[[Database structure explanation]]
