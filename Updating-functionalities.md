@@ -8,7 +8,7 @@ To change the current season, you must edit the file `sep2015e/current_season`. 
 
 _While we do not ignore that this functionality is very useful, it is also very complicated and error-prone to create an automatized method for it, which is why this detailed guide has been given instead._
 
-To add new registration options (such as wether the players will participate in a barbecue...), you can update the file `players/models.py`. In the class `UserRegistration`, add the following line:
+To add new registration options (such as wether the players will participate in a barbecue...), you can update the file `players/models.py`. In the class `UserRegistration`, add the following line (replacing the option name by whatever suits you):
 
     <option name> = models.BooleanField(default=False)
 
