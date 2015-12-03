@@ -16,14 +16,23 @@ Once that is done, you must change in the file ´players/forms.py`, under the cl
 
 You must then make the information available for the registering player. To do so, go to `templates/players/register.html` and find the two locations of the following code:
 
-									<div class="row field">
-										<div class="col-sm-4">
-											<label for="id_bbq">BBQ:</label>
-										</div>
-										<div class="col-sm-4">
-											{{ reg1.bbq }}
-										</div>
-										<div class="col-sm-4 required">
-											{{ reg1.bbq.errors }}
-										</div>
-									</div>
+	<div class="row field">
+		<div class="col-sm-4">
+			<label for="id_bbq">BBQ:</label>
+		</div>
+		<div class="col-sm-4">
+			{{ reg1.bbq }}
+		</div>
+		<div class="col-sm-4 required">
+			{{ reg1.bbq.errors }}
+		</div>
+	</div>
+
+Make a copy right after it, replace `bbq` by `<option name>` and the label by your user-friendly label for this option.
+
+In order to make this change visible to the staff, you must repeat the last step in the file `templates/staff/particular_player.html`.
+
+Finally, update your models by entering the following commands:
+
+    python3 manage.py makemigrations players
+    python3 manage.py migrate
