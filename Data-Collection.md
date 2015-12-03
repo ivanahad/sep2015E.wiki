@@ -1,6 +1,6 @@
 All the data asked when a user register on the website are kept in the database for later use. Staff member can, for example, contact a user by mail, email or phone if something is unclear with his registration, if his payment have not be done before due date, or to offer participation in a future event.
 
-**TODO**: the possibility to remove said data from the database through email verification is planned to conform with privacy regulations. Until this feature has been implemented, only an admin can remove user data from the database.
+An user that would like their data to be removed from the database can either contact the organization through the [[Contact]] page, or use the Privacy link in the footer.
 
 In the same way and for the same purposes, data of court owners who have made their terrain available to the organization are kept in the database, along with the information on their terrain.
 
