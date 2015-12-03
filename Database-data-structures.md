@@ -6,23 +6,23 @@ For information on database deployment, see [[this page|Django Deployment#Databa
 
 # Players
 
-* User -> A player, with his general personal informations.
-* UserRegistration -> The registration of a user for one season, with volatile informations (level, payment, activities...).
-* Pair -> The registration of a team of two players for matches in a season.
+* `User`  A player, with his general personal informations.
+* `UserRegistration`  The registration of a user for one season, with volatile informations (level, payment, activities...).
+* `Pair`  The registration of a team of two players for matches in a season.
 
 # Tournament
 
-* Tournament -> An individual tournament, with his name, level, season, participants... And several methods to alter or retrieve its state. This object also includes the registered pairs and solo participants.
-* Pool -> A pool of players for the initial part of the tournament, and the winner that will be able to progress.
-* Match -> A match between two teams, with the court used and the score if it has already been played.
-* TournamentNode -> A tree node for the tournament knockoff, since that object can not be stored in a traditional database.
+* `Tournament`  An individual tournament, with his name, level, season, participants... And several methods to alter or retrieve its state. This object also includes the registered pairs and solo participants.
+* `Pool`  A pool of players for the initial part of the tournament, and the winner that will be able to progress.
+* `Match`  A match between two teams, with the court used and the score if it has already been played.
+* `TournamentNode`  A tree node for the tournament knockoff, since that object can not be stored in a traditional database.
 
 # Courts
 
-* Court -> A court and the related informations on both the court (address, ground...) and the contact informations of the owner.
+* `Court`  A court and the related informations on both the court (address, ground...) and the contact informations of the owner.
 
 # Staff
 
-* Staff -> A staff member. Stores additional informations besides what's included in Django's default authentification models.
-* Messages -> Messages posted and shared with other staff members.
-* Files -> Files uploaded and shared with other staff members.
+* `Staff`  A staff member. Stores additional informations besides what's included in Django's default authentification models.
+* `Messages`  Messages posted and shared with other staff members.
+* `Files`  Files uploaded and shared with other staff members.
