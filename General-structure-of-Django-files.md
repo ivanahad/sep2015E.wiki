@@ -17,7 +17,7 @@ The core of most computations, queries and rendering duties in the application i
 
 What view is called is defined in the files `urls.py`. Those _should_ pass any request made to an application to one view method in the application, or to a sub-application. they can also parse some parts of the urls and send them as parameters to the method.
 
-The view method itself receive the request (and the related parameters, such as GET or POST method, forms contents, etc), make the needed operations (such as querying the application database), reading or loading forms... then returns a render for the page based on a [[template|#Templates]] and the parameters, or redirects the user to another page.
+The view method itself receive the request (and the related parameters, such as GET or POST method, forms contents, etc), make the needed operations (such as querying the application database, reading or loading forms...) then returns a render for the page based on a [[template|#Templates]] and the parameters, or redirects the user to another page.
 
 The first "folder" of a request _should be_ the name of the application which contains the view that will generate the page. So, a URL for the application `staff` will start with `<domain>/staff/`.
 
