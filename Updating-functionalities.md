@@ -4,8 +4,26 @@ A season is what separate tournaments and user registrations from one year to th
 
 To change the current season, you must edit the file `sep2015e/current_season`. The new season can be any string (a year is fine).
 
-## Add new registration options
+## Add new registration option
+
+_While we do not ignore that this functionality is very useful, it is also very complicated and error-prone to create an automatized method for it, which is why this detailed guide has been given instead._
 
 To add new registration options (such as wether the players will participate in a barbecue...), you can update the file `players/models.py`. In the class `UserRegistration`, add the following line:
 
     <option name> = models.BooleanField(default=False)
+
+Once that is done, you must change in the file ´players/forms.py`, under the class `Meta` located in the class `RegistrationForm`, you will see a variable named `fields`. You must add in that field the name of your new option (`<option name>`).
+
+You must then make the information available for the registering player. To do so, go to `templates/players/register.html` and find the two locations of the following code:
+
+									<div class="row field">
+										<div class="col-sm-4">
+											<label for="id_bbq">BBQ:</label>
+										</div>
+										<div class="col-sm-4">
+											{{ reg1.bbq }}
+										</div>
+										<div class="col-sm-4 required">
+											{{ reg1.bbq.errors }}
+										</div>
+									</div>
