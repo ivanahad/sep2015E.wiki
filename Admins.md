@@ -4,4 +4,4 @@ _This page is intended for use of developers, admins or other people who are sus
 
 [[Description of the database models|Database data structures]]
 
-[[How to update or add now functionalities]]
+[[How to update or add now functionalities|Updating functionalities]]
