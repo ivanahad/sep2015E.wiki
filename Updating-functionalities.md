@@ -14,7 +14,7 @@ To add new registration options (such as wether the players will participate in 
 
 Once that is done, you must change in the file `players/forms.py`, under the class `Meta` located in the class `RegistrationForm`, you will see a variable named `fields`. You must add in that field the name of your new option (`<option name>`).
 
-You must then make the information available for the registering player. To do so, go to `templates/players/register.html` and find the two locations of the following code (with `reg1` replaced by `reg2`):
+You must then make the information available for the registering player. To do so, go to `templates/players/register.html` and find the **two** locations of the following code (with `reg1` replaced by `reg2`):
 
 	<div class="row field">
 		<div class="col-sm-4">
