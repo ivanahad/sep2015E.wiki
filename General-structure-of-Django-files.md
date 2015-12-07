@@ -3,7 +3,7 @@ This page will describe the general structures of Django, so that you can know w
 # Models
 
 ## Data models
-Each [[application|Website applications division]] contains a file named `models.py`. That file contains the description of the data models used in the [[database|Databse data structure]] and related to that application.
+Each [application](https://docs.djangoproject.com/en/1.9/ref/applications/) contains a file named `models.py`. That file contains the description of the data models used in the [[database|Database data structure]] and related to that application.
 For example, the file `players/models.py` will describe the `User`, `UserRegistration` and `Pair` models, while the file `tournament/models.py` will describe `Tournament`, `Pool` and `Match`.
 
 Note: a "model" is one class in a `models` file. It can be seen as one table in a database.
