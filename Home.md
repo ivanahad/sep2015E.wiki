@@ -4,16 +4,9 @@ Welcome to the documentation for the software developed by group E for the LINGI
 
 ## Quickstart
 
-For developers and admins : [[Admins]]
 
 For users : [[Users]]
 
-## Website navigation
+For staff members: [[Staff]]
 
-**TODO**
-
-## Data management
-
-[[What kind of data are collected ?|Data Collection]]
-
-[[Database structure explanation]]
+For developers and admins : [[Admins]]
