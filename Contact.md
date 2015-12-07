@@ -1,0 +1,1 @@
+Vous pouvez contacter le staff si vous souhaitez modifier votre inscription ou recevoir des informations supplémentaires. Toutes les informations sont sur la page https://sep2015e.herokuapp.com/contact.
