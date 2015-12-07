@@ -1,6 +1,8 @@
 ## Create a new staff user
 
-To create a new user, you must be logged in as an admin user. Go to the [following page](http://sep2015e.herokuapp.com/admin/auth/user/add/) and fill the information fields. Click the "Save" button, and you will be redirected to a page where you can enter additional information. **The most important one** is to check the "Staff status" box.
+To create a new user, you must be logged in as an admin user. You don't need to edit the software source files.
+
+Go to the [following page](http://sep2015e.herokuapp.com/admin/auth/user/add/) and fill the information fields. Click the "Save" button, and you will be redirected to a page where you can enter additional information. **The most important one** is to check the "Staff status" box.
 
 Afterwards, you must go to [this page](http://sep2015e.herokuapp.com/admin/staff/staff/add/) and fill some additional informations on the staff member.
 
