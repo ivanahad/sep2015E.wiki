@@ -1,3 +1,7 @@
+## Create a new staff user
+
+***TODO***
+
 ## Change the season
 
 A season is what separate tournaments and user registrations from one year to the other. Changing the current season means hiding the stale information and basically restarting with clean data. Permanent informations such as courts and players are kept, while all links to temporary informations such as tournaments and matches are removed (the information is kept, but hidden).
